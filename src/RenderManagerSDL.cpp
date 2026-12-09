@@ -135,7 +135,7 @@ void RenderManagerSDL::init(int xResolution, int yResolution, bool fullscreen)
 	SDL_FreeSurface(tmpSurface);
 
 	// Load background
-	tmpSurface = loadSurface("backgrounds/strand2.bmp");
+	tmpSurface = loadSurface("backgrounds/hsWorms.bmp");
 	mBackground = SDL_CreateTextureFromSurface(mRenderer, tmpSurface);
 	BufferedImage* bgImage = new BufferedImage;
 	bgImage->w = tmpSurface->w;
